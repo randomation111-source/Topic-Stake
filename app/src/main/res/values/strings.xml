@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">TOPIK Stake</string>
+    <string name="ghost_label_format">Призрак: %1$d / 10</string>
+    <string name="ghost_show_hint">Показать Призрак</string>
+    <string name="bank_label_format">Банк: %1$d / 60 CM</string>
+    <string name="stake_and_start">ПОСТАВИТЬ И НАЧАТЬ</string>
+    <string name="pass_today">Я сегодня пас</string>
+    <string name="stake_min_format">%1$d мин</string>
+    <string name="skip_timer_test">Пропустить таймер (тест)</string>
+    <string name="play_recording">Запись</string>
+    <string name="stop_recording">Стоп</string>
+    <string name="take_cm_format">ЗАБРАТЬ (+%1$d CM)</string>
+    <string name="double_all_in">УДВОИТЬ (ВА-БАНК)</string>
+    <string name="back_to_arena">НА АРЕНУ</string>
+    <string name="to_cooldown">К ТАЙМЕРУ</string>
+    <string name="review_one_mistake">Разбор 1 ошибки (−1 мин)</string>
+    <string name="hold_to_speak">ГОВОРЮ (УДЕРЖИВАТЬ)</string>
+    <string name="abort_round">Сдаться</string>
+</resources>

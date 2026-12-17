@@ -1,0 +1,6 @@
+{
+  "name": "TOPIK Stake",
+  "description": "Жёсткий аркадный тренажёр для TOPIK II 5–6 гып и speaking против залипания в YouTube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
